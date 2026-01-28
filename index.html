@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Neon Roulette</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Random<span class="highlight">Spine</span></h1>
+            <p>Paste your list below & spin the wheel</p>
+        </header>
+
+        <main>
+            <div class="input-section" id="inputSection">
+                <textarea id="itemsInput" placeholder="Alpha&#10;Beta&#10;Gamma&#10;Delta"></textarea>
+                <div class="info-text" id="countDisplay">0 items</div>
+                <button id="createBtn" class="primary-btn">Create Wheel</button>
+            </div>
+
+            <div class="wheel-section hidden" id="wheelSection">
+                <div class="wheel-container">
+                    <canvas id="wheelCanvas" width="350" height="350"></canvas>
+                    <div class="pointer"></div>
+                </div>
+                <div class="controls">
+                    <button id="spinBtn" class="spin-btn">SPIN</button>
+                    <button id="editBtn" class="secondary-btn">Edit List</button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Result Modal -->
+        <div id="resultModal" class="modal hidden">
+            <div class="modal-content">
+                <h2>Winner!</h2>
+                <div id="winnerDisplay" class="winner-text"></div>
+                <button id="closeModalBtn" class="primary-btn">Cool</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
